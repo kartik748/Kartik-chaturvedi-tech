@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bat Ball Stump Game</title>
+
+  <link rel="stylesheet" href="pro.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>🏏 Bat Ball Stump Game</h1>
+
+    <div class="score-board">
+      <h2>Wins: <span id="wins">0</span></h2>
+      <h2>Losses: <span id="losses">0</span></h2>
+      <h2>Ties: <span id="ties">0</span></h2>
+    </div>
+
+    <div class="buttons">
+
+      <button onclick="playGame('Bat')">
+        <img src="bat.jpg" alt="Bat">
+        <p>Bat</p>
+      </button>
+
+      <button onclick="playGame('Ball')">
+        <img src="ball.jpg" alt="Ball">
+        <p>Ball</p>
+      </button>
+
+      <button onclick="playGame('Stump')">
+        <img src="stump.jpg" alt="Stump">
+        <p>Stump</p>
+      </button>
+
+    </div>
+
+    <div class="result-box">
+      <h2 id="user-choice"></h2>
+      <h2 id="computer-choice"></h2>
+      <h1 id="game-result"></h1>
+    </div>
+
+    <button class="reset-btn" onclick="resetScore()">
+      Reset Score
+    </button>
+
+  </div>
+
+  <script src="pro.js"></script>
+</body>
+</html>
